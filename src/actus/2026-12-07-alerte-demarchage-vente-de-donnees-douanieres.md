@@ -2,7 +2,6 @@
 title: "Alerte : démarchage pour vendre des « données douanières »"
 date: "2026-12-07"
 resume: "La DISSE signale un démarchage actif auprès d'entreprises françaises par des sociétés étrangères, notamment asiatiques, qui proposent de vendre des données douanières sur leurs concurrents ou leurs futurs clients. Ne donnez pas suite."
-lien: "https://lekiosque.finances.gouv.fr/"
 ---
 **Source : DISSE, 7 décembre 2026.**
 
