@@ -1,7 +1,7 @@
 # Configuration de l'interface d'administration (Sveltia CMS)
 backend:
   name: github
-  repo: romL-lab/site-seco
+  repo: bicmontpellier/seco
   branch: main
   commit_messages:
     create: "Ajout : {{slug}}"
@@ -10,8 +10,8 @@ backend:
     uploadMedia: "Fichier ajouté : {{path}}"
     deleteMedia: "Fichier supprimé : {{path}}"
 
-site_url: https://roml-lab.github.io/site-seco/
-display_url: https://roml-lab.github.io/site-seco/
+site_url: https://bicmontpellier.github.io/seco/
+display_url: https://bicmontpellier.github.io/seco/
 locale: fr
 
 media_folder: src/fichiers

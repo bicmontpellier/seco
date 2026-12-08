@@ -38,7 +38,7 @@ export default function (eleventyConfig) {
   // Les liens saisis dans l'administration commencent par « / » : on ajoute le préfixe GitHub Pages.
   eleventyConfig.addTransform("prefixe", function (content) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
-    const prefix = (process.env.PATH_PREFIX || "/site-seco/").replace(/\/$/, "");
+    const prefix = (process.env.PATH_PREFIX || "/seco/").replace(/\/$/, "");
     if (!prefix) return content;
     return content.replace(/(href|src)="\/(fichiers|ressources|agenda|actualites|contact|comprendre|cyber|reglementation|se-tester|incident)([\/"?#])/g, `$1="${prefix}/$2$3`);
   });
@@ -70,7 +70,7 @@ export default function (eleventyConfig) {
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
     markdownTemplateEngine: "njk",
     htmlTemplateEngine: "njk",
-    // Adresse GitHub Pages : https://roml-lab.github.io/site-seco/
-    pathPrefix: process.env.PATH_PREFIX || "/site-seco/",
+    // Adresse GitHub Pages : https://bicmontpellier.github.io/seco/
+    pathPrefix: process.env.PATH_PREFIX || "/seco/",
   };
 }
