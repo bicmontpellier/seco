@@ -25,5 +25,5 @@
     }
   ],
   "chiffres_source": "Chiffres nationaux de la sécurité économique.",
-  "kit_diffusion": "Votre entreprise est-elle bien protégée ? Le site SECO du BIC de Montpellier réunit les guides officiels, les outils d'autodiagnostic gratuits (DIAGSECO, NIS2…), les alertes de la DGSI et la marche à suivre en cas d'incident. Accès libre : https://roml-lab.github.io/site-seco/"
+  "kit_diffusion": "Votre entreprise est-elle bien protégée ? Le site SECO du BIC de Montpellier réunit les guides officiels, les outils d'autodiagnostic gratuits (DIAGSECO, NIS2…), les alertes de la DGSI et la marche à suivre en cas d'incident. Accès libre : https://bicmontpellier.github.io/seco/"
 }
