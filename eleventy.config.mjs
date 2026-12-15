@@ -62,8 +62,9 @@ export default function (eleventyConfig) {
     const [y, m] = iso(d).split("-").map(Number);
     return `${MOIS[m - 1]} ${y}`;
   });
+  const iso = (d) => (d instanceof Date ? d.toISOString() : String(d ?? ""));
   eleventyConfig.addCollection("ressources", (api) =>
-    api.getFilteredByGlob("src/ressources/*.md").sort((a, b) => (a.data.ordre ?? 99) - (b.data.ordre ?? 99) || a.data.title.localeCompare(b.data.title, "fr"))
+    api.getFilteredByGlob("src/ressources/*.md").sort((a, b) => iso(b.data.ajout).localeCompare(iso(a.data.ajout)) || (a.data.ordre ?? 99) - (b.data.ordre ?? 99) || a.data.title.localeCompare(b.data.title, "fr"))
   );
 
   return {
