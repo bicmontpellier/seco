@@ -63,7 +63,7 @@ export default function (eleventyConfig) {
     return `${MOIS[m - 1]} ${y}`;
   });
   eleventyConfig.addCollection("ressources", (api) =>
-    api.getFilteredByGlob("src/ressources/*.md").sort((a, b) => (a.data.ordre ?? 99) - (b.data.ordre ?? 99) || a.data.title.localeCompare(b.data.title, "fr"))
+    api.getFilteredByGlob("src/ressources/*.md").sort((a, b) => (b.data.ajout ? iso(b.data.ajout) : "").localeCompare(a.data.ajout ? iso(a.data.ajout) : "") || (a.data.ordre ?? 99) - (b.data.ordre ?? 99) || a.data.title.localeCompare(b.data.title, "fr"))
   );
 
   return {

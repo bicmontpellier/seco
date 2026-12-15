@@ -93,6 +93,7 @@ collections:
       - { name: source, label: "Source (ANSSI, SISSE…)", widget: string, required: false }
       - { name: fichier, label: "Fichier à télécharger", widget: file, required: false }
       - { name: lien, label: "Ou lien externe", widget: string, required: false, hint: "Si un fichier est joint, c'est lui qui est proposé." }
+      - { name: ajout, label: "Date d'ajout", widget: datetime, time_format: false, date_format: "DD/MM/YYYY", format: "YYYY-MM-DD", required: false, hint: "Remplie automatiquement : la ressource la plus récente s'affiche en haut." }
       - { name: ordre, label: "Ordre d'affichage", widget: number, required: false, value_type: int, hint: "Plus petit = plus haut dans la liste." }
 
   - name: pages
