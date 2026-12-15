@@ -5,5 +5,5 @@
     { "id": "donnees", "nom": "Données sensibles" },
     { "id": "regl", "nom": "Réglementation" }
   ],
-  "types": ["Guide", "Fiche", "Flash DGSI", "Outil", "Tableur", "Formation"]
+  "types": ["Guide", "Fiche", "Flash DGSI", "Outil", "Tableur", "Formation", "Podcast"]
 }

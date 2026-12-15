@@ -88,7 +88,7 @@ collections:
           - { label: "Cybersécurité", value: cyber }
           - { label: "Données sensibles", value: donnees }
           - { label: "Réglementation", value: regl }
-      - { name: type, label: Type, widget: select, options: ["Guide", "Fiche", "Flash DGSI", "Outil", "Tableur", "Formation"] }
+      - { name: type, label: Type, widget: select, options: ["Guide", "Fiche", "Flash DGSI", "Outil", "Tableur", "Formation", "Podcast"] }
       - { name: resume, label: Résumé, widget: text }
       - { name: source, label: "Source (ANSSI, SISSE…)", widget: string, required: false }
       - { name: fichier, label: "Fichier à télécharger", widget: file, required: false }
