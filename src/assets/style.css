@@ -189,3 +189,9 @@ footer a{color:var(--bg);opacity:.85}
 .ev-img{width:100%;height:auto}
 details.ev,details.ev .body,details.ev summary > *{min-width:0}
 details.ev{overflow-wrap:anywhere}
+/* Tableaux et citations dans les textes */
+.prose table{width:100%;border-collapse:collapse;font-size:.95rem;display:block;overflow-x:auto}
+.prose th,.prose td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--muted)}
+.prose th{background:var(--teal-soft);color:var(--teal);font-family:var(--display)}
+.prose td strong{color:var(--ink)}
+.prose blockquote{border-left:4px solid var(--coral);background:var(--coral-soft);padding:10px 14px;border-radius:0 8px 8px 0;margin:10px 0;color:var(--ink)}

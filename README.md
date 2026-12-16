@@ -14,7 +14,7 @@ Ce que vous pouvez modifier :
 - **Actualités** : les 3 plus récentes s'affichent sur l'accueil.
 - **Agenda** : un événement passé bascule seul dans « Ateliers passés ».
 - **Ressources** : guides et fichiers (PDF, Excel), filtrables par thème et par type.
-- **Pages de fond** : Comprendre la SECO, Menaces cyber, Réglementation.
+- **Pages de fond** : Comprendre la SECO, Menaces et arnaques, Se protéger, Réglementation.
 - **Réglages** : texte d'accueil, coordonnées du référent, chiffres clés, outils, page « En cas d'incident », menu.
 
 ## Fonctionnement technique
