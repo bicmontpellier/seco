@@ -1,0 +1,86 @@
+{
+  "titre": "Quiz : avez-vous les bons réflexes ?",
+  "introduction": "8 questions tirées des sessions de sensibilisation SECO du BIC. Aucune réponse n'est enregistrée.",
+  "questions": [
+    {
+      "question": "Votre dirigeant, en déplacement, vous demande par courriel un virement urgent et confidentiel. Que faites-vous ?",
+      "choix": [
+        "J'exécute : c'est le patron et c'est urgent",
+        "Je le rappelle sur son numéro habituel avant toute action",
+        "Je réponds au courriel pour demander confirmation"
+      ],
+      "bonne": 2,
+      "explication": "Urgence, autorité et secret : c'est la signature de l'arnaque au président. Vérifiez toujours par un autre canal, avec un numéro que vous connaissez déjà."
+    },
+    {
+      "question": "Un fournisseur vous annonce un changement de coordonnées bancaires. Quel est le bon réflexe ?",
+      "choix": [
+        "Appeler le fournisseur à son numéro habituel pour confirmer",
+        "Mettre à jour le RIB pour ne pas retarder le paiement",
+        "Demander le nouveau RIB sur papier à en-tête"
+      ],
+      "bonne": 1,
+      "explication": "Le faux changement de RIB est une fraude très courante. Un papier à en-tête se falsifie facilement : seul un appel à un contact connu fait foi."
+    },
+    {
+      "question": "Votre entreprise est victime d'un rançongiciel. Faut-il payer la rançon ?",
+      "choix": [
+        "Oui, c'est le plus rapide pour reprendre l'activité",
+        "Seulement si l'assurance rembourse",
+        "Non, jamais"
+      ],
+      "bonne": 3,
+      "explication": "Payer ne garantit pas de récupérer les données, finance le crime organisé et vous expose à une nouvelle attaque. Isolez les postes, portez plainte sous 72 heures et appelez 17Cyber."
+    },
+    {
+      "question": "Quelle part de l'information d'une entreprise est, en général, réellement stratégique ou confidentielle ?",
+      "choix": [
+        "Environ 20 %",
+        "Environ 5 %",
+        "Plus de 50 %"
+      ],
+      "bonne": 1,
+      "explication": "Environ 15 % d'informations stratégiques et 5 % de confidentielles. Identifier ces 20 % permet de concentrer vos efforts sans freiner l'activité."
+    },
+    {
+      "question": "Une agence étrangère vous demande directement des données de vos clients pour une enquête. Que faites-vous ?",
+      "choix": [
+        "Je réponds pour montrer ma bonne foi",
+        "Je ne transmets rien et j'alerte les autorités françaises",
+        "J'envoie seulement une partie des données"
+      ],
+      "bonne": 2,
+      "explication": "La loi de blocage interdit de transmettre ces informations hors des voies officielles d'entraide judiciaire. Prévenez la DISSE ou votre référent SECO."
+    },
+    {
+      "question": "Vous partez sur un salon à l'étranger. Quel ordinateur emportez-vous ?",
+      "choix": [
+        "Mon ordinateur habituel, avec tous mes projets",
+        "Une clé USB avec mes présentations, c'est plus discret",
+        "Un ordinateur dédié, sans données sensibles"
+      ],
+      "bonne": 3,
+      "explication": "Voyagez léger : un ordinateur et un téléphone de voyage, sans fichiers de projets. Et ne laissez jamais vos équipements sans surveillance, même à l'hôtel."
+    },
+    {
+      "question": "Votre startup développe un algorithme de détection par drone, uniquement pour un usage civil. Pouvez-vous l'exporter librement ?",
+      "choix": [
+        "Oui, puisque l'usage est civil",
+        "Pas forcément : il peut s'agir d'un bien à double usage",
+        "Oui, si le client est européen"
+      ],
+      "bonne": 2,
+      "explication": "C'est l'usage possible qui compte, pas l'intention. Vérifiez la liste de contrôle européenne et, en cas de doute, renseignez-vous avant d'exporter."
+    },
+    {
+      "question": "Le photocopieur loué de votre entreprise arrive en fin de contrat. Y a-t-il un risque ?",
+      "choix": [
+        "Oui : son disque dur garde une copie des documents",
+        "Non, il ne fait que des copies",
+        "Seulement s'il est connecté à Internet"
+      ],
+      "bonne": 1,
+      "explication": "Les photocopieurs contiennent un disque dur. Prévoyez au contrat de rester propriétaire du disque, ou de le faire effacer devant vous."
+    }
+  ]
+}

@@ -35,6 +35,12 @@
       "editeur": "Have I Been Pwned",
       "texte": "Vérifiez si un courriel ou un téléphone figure dans une fuite de données connue.",
       "lien": "https://haveibeenpwned.com/"
+    },
+    {
+      "nom": "SecNumacadémie",
+      "editeur": "ANSSI",
+      "texte": "Le MOOC gratuit de l'ANSSI pour se former, vous et vos salariés, aux bases de la cybersécurité, à son rythme.",
+      "lien": "https://secnumacademie.gouv.fr/"
     }
   ]
 }

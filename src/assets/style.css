@@ -195,3 +195,17 @@ details.ev{overflow-wrap:anywhere}
 .prose th{background:var(--teal-soft);color:var(--teal);font-family:var(--display)}
 .prose td strong{color:var(--ink)}
 .prose blockquote{border-left:4px solid var(--coral);background:var(--coral-soft);padding:10px 14px;border-radius:0 8px 8px 0;margin:10px 0;color:var(--ink)}
+/* Quiz */
+.quiz{display:grid;gap:16px}
+.quiz fieldset{margin:0}
+.quiz legend{padding:0}
+.quiz .choix{display:grid;gap:8px}
+.quiz .opt{text-align:left;font:inherit;padding:10px 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer}
+.quiz .opt:hover:not(:disabled){border-color:var(--teal)}
+.quiz .opt:disabled{cursor:default}
+.quiz .opt.ok{border-color:var(--teal);background:var(--teal-soft);font-weight:600}
+.quiz .opt.ok::before{content:"✓ "}
+.quiz .opt.ko{border-color:var(--coral);background:var(--coral-soft)}
+.quiz .opt.ko::before{content:"✗ "}
+.quiz .expl{color:var(--ink)}
+.quiz .score{border-color:var(--teal)}

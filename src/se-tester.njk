@@ -12,4 +12,28 @@ permalink: /se-tester/
     <div class="card tool"><span class="who">{{ o.editeur }}</span><h3>{{ o.nom }}</h3><p>{{ o.texte }}</p><a class="more" href="{{ o.lien }}">Ouvrir →</a></div>
     {% endfor %}
   </div>
+  <div class="section quiz" id="quiz">
+    <h2>{{ quiz.titre }}</h2>
+    <p class="src">{{ quiz.introduction }}</p>
+    {% for q in quiz.questions %}
+    <fieldset class="card q" data-bonne="{{ q.bonne }}">
+      <legend><span class="box-label">{{ loop.index }} / {{ quiz.questions | length }}</span></legend>
+      <h3>{{ q.question }}</h3>
+      <div class="choix">{% for c in q.choix %}<button type="button" class="opt" data-n="{{ loop.index }}">{{ c }}</button>{% endfor %}</div>
+      <p class="expl" hidden>{{ q.explication }}</p>
+    </fieldset>
+    {% endfor %}
+    <div class="card score" id="quiz-score" hidden><h3></h3><p>Pour aller plus loin, faites le diagnostic DIAGSECO ou <a href="{{ '/se-proteger/' | url }}">découvrez les bons réflexes</a>.</p></div>
+  </div>
 </section>
+<script>
+(function(){
+  var qs=document.querySelectorAll('.quiz .q'),ok=0,done=0,score=document.getElementById('quiz-score');
+  qs.forEach(function(q){q.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b||q.dataset.fait)return;q.dataset.fait=1;done++;
+    var bonne=q.dataset.bonne,juste=b.dataset.n===bonne;if(juste)ok++;
+    q.querySelectorAll('.opt').forEach(function(o){o.disabled=true;if(o.dataset.n===bonne)o.classList.add('ok')});
+    if(!juste)b.classList.add('ko');
+    var ex=q.querySelector('.expl');ex.hidden=false;ex.insertAdjacentHTML('afterbegin','<strong>'+(juste?'Bonne réponse. ':'Pas tout à fait. ')+'</strong>');
+    if(done===qs.length){score.hidden=false;score.querySelector('h3').textContent='Votre score : '+ok+' / '+qs.length}});});
+})();
+</script>

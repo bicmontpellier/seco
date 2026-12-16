@@ -40,7 +40,16 @@ export default function (eleventyConfig) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
     const prefix = (process.env.PATH_PREFIX || "/seco/").replace(/\/$/, "");
     if (!prefix) return content;
-    return content.replace(/(href|src)="\/(fichiers|ressources|agenda|actualites|contact|comprendre|cyber|reglementation|se-tester|incident)([\/"?#])/g, `$1="${prefix}/$2$3`);
+    return content.replace(/(href|src)="\/(fichiers|ressources|agenda|actualites|contact|comprendre|cyber|reglementation|se-proteger|se-tester|flash-dgsi|incident)([\/"?#])/g, `$1="${prefix}/$2$3`);
+  });
+
+  // Liens externes : ouverture dans un nouvel onglet (règle du site).
+  eleventyConfig.addTransform("liensExternes", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/<a\s([^>]*?)href="(https?:\/\/[^"]+)"([^>]*)>/g, (tag, avant, href, apres) => {
+      if (/\btarget=/.test(avant + apres) || href.startsWith("https://bicmontpellier.github.io/seco")) return tag;
+      return `<a ${avant}href="${href}"${apres} target="_blank" rel="noopener">`;
+    });
   });
 
   const byDateDesc = (a, b) => iso(b.data.date).localeCompare(iso(a.data.date));
