@@ -5,8 +5,12 @@
       "url": "/comprendre/"
     },
     {
-      "titre": "Menaces cyber",
+      "titre": "Menaces et arnaques",
       "url": "/cyber/"
+    },
+    {
+      "titre": "Se protéger",
+      "url": "/se-proteger/"
     },
     {
       "titre": "Réglementation",

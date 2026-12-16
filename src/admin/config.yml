@@ -99,7 +99,7 @@ collections:
   - name: pages
     label: Pages de fond
     label_singular: Page
-    description: "Comprendre la SECO, Menaces cyber, Réglementation : une introduction puis des sections de cartes."
+    description: "Comprendre la SECO, Menaces et arnaques, Se protéger, Réglementation : une introduction puis des sections de cartes."
     folder: src/pages
     create: false
     delete: false

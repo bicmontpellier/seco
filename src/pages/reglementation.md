@@ -2,7 +2,7 @@
 title: "Réglementation : êtes-vous concerné ?"
 menu: "Réglementation"
 permalink: "/reglementation/"
-ordre: 3
+ordre: 4
 introduction: "Plusieurs textes récents touchent les startups et PME innovantes, souvent sans qu'elles le sachent."
 sections:
   - titre: ""
