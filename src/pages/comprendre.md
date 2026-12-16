@@ -14,13 +14,13 @@ sections:
     colonnes: 1
     blocs:
       - etiquette: ""
-        titre: "Vous concentrez ce que vos concurrents veulent obtenir"
+        titre: "Vous détenez ce que d'autres convoitent"
         texte: |
           - Une technologie différenciante, souvent dans un secteur stratégique.
-          - Des compétences rares, donc des personnes clés faciles à approcher.
-          - Une structure souvent sans responsable de la sécurité informatique, sans juriste, sans procédures écrites.
+          - Des compétences rares, portées par quelques personnes clés, facilement identifiables.
+          - Une structure encore en construction, sans responsable de la sécurité informatique et aux procédures pas encore établies.
           - Une forte visibilité : pitchs, salons, médias, LinkedIn.
-          - Des levées de fonds qui attirent des investisseurs, pas toujours bienveillants.
+          - Des levées de fonds et des dépôts de brevets qui attirent des sollicitations douteuses : faux investisseurs, usurpations d'identité, prestataires opportunistes.
   - titre: ""
     colonnes: 2
     blocs:
