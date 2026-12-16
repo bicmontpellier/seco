@@ -5,6 +5,25 @@ permalink: "/cyber/"
 ordre: 2
 introduction: "Ce qu'ils veulent, comment ils l'obtiennent. Les attaques combinent souvent des méthodes physiques, humaines et informatiques. En cybersécurité, la question n'est pas de savoir si une attaque surviendra, mais quand."
 sections:
+  - titre: "Les méthodes d'approche"
+    colonnes: 3
+    blocs:
+      - etiquette: ""
+        titre: "Les visites externes"
+        texte: |
+          Étudiants qui réalisent une « étude », auditeurs, consultants, stagiaires, visiteurs, prestataires : des présences légitimes en apparence, qui donnent accès à vos locaux, vos documents ou votre réseau.
+
+          Le bon réflexe : un accès limité au strict nécessaire, un accompagnement sur place et des droits supprimés au départ.
+      - etiquette: ""
+        titre: "Les déplacements et les événements"
+        texte: |
+          Salons, colloques, voyages à l'étranger, hôtels, transports : des lieux où l'on parle beaucoup et où l'on surveille moins son matériel. Vols ciblés, écoutes, clé USB ou ordinateur « prêtés » sont des techniques courantes.
+      - etiquette: ""
+        titre: "L'approche des personnes"
+        texte: |
+          Une approche personnelle, progressive, souvent hors du cadre professionnel, pour obtenir peu à peu des informations.
+
+          Le renseignement américain a résumé, pendant la guerre froide, les raisons qui poussent une personne de confiance à trahir. C'est la grille **MICE** : l'argent (*Money*), l'idéologie, la compromission et l'ego.
   - titre: "Les techniques cyber"
     colonnes: 3
     blocs:
