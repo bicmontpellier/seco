@@ -179,6 +179,22 @@ collections:
               - { name: editeur, label: Éditeur, widget: string }
               - { name: texte, label: Description, widget: text }
               - { name: lien, label: Lien, widget: string }
+      - name: quiz
+        label: "Quiz de la page Se tester"
+        file: src/_data/quiz.json
+        fields:
+          - { name: titre, label: Titre, widget: string }
+          - { name: introduction, label: Introduction, widget: text }
+          - name: questions
+            label: Questions
+            label_singular: Question
+            widget: list
+            summary: "{{fields.question}}"
+            fields:
+              - { name: question, label: Question, widget: text }
+              - { name: choix, label: "Réponses proposées", widget: list, field: { name: reponse, label: Réponse, widget: string } }
+              - { name: bonne, label: "Numéro de la bonne réponse (1 pour la première)", widget: number, value_type: int, min: 1 }
+              - { name: explication, label: "Explication affichée après la réponse", widget: text }
       - name: incident
         label: "Page En cas d'incident"
         file: src/_data/incident.json

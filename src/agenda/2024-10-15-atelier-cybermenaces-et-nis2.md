@@ -5,3 +5,5 @@ lieu: "Halle de l'Innovation et visio"
 resume: "Coorganisé par le BIC et Digital 113 : sécurité de la chaîne CI/CD (Aurélien Coget, R2devOps) et préparation à NIS2."
 image: "/fichiers/atelier-nis2.jpg"
 ---
+
+Un espace de discussion et d'échanges sur les cybermenaces, les obligations de conformité à la directive NIS2 et les bonnes pratiques pour renforcer la cybersécurité des startups et des entreprises innovantes.
