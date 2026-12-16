@@ -5,28 +5,6 @@ permalink: "/cyber/"
 ordre: 2
 introduction: "Ce qu'ils veulent, comment ils l'obtiennent. Les attaques combinent souvent des méthodes physiques, humaines et informatiques. En cybersécurité, la question n'est pas de savoir si une attaque surviendra, mais quand."
 sections:
-  - titre: "Les méthodes d'approche"
-    colonnes: 2
-    blocs:
-      - etiquette: "Méthodes ouvertes"
-        titre: "Légales en apparence, redoutablement efficaces"
-        texte: |
-          - **Veille** : un « audit » réalisé par des étudiants peut servir à collecter de l'information.
-          - **Salons et colloques** : un salon se prépare. Un ordinateur prêté ou une clé USB offerte peut aspirer vos données.
-          - **Stagiaires, chercheurs invités** : des accès parfois plus larges que nécessaire.
-          - **Séjours à l'étranger et transports** : écoutes, captation des flux de données, regards par-dessus l'épaule.
-          - **Société de nettoyage** : elle passe partout, y compris près des ordinateurs.
-          - **Audits et consultants** : attention à l'accès qu'on leur donne au réseau.
-          - **Programmes internationaux** : pas de paranoïa, mais de la vigilance.
-      - etiquette: "Méthodes clandestines"
-        titre: "Discrètes, et de plus en plus fréquentes"
-        texte: |
-          - **Applications malveillantes** qui récupèrent des données en arrière-plan.
-          - **Photocopieurs** : ils contiennent un disque dur qui garde une copie des documents. Restez propriétaire de ce disque.
-          - **Vols ciblés** d'ordinateurs ou de documents, à l'hôtel ou au domicile.
-          - **Manipulation relationnelle** : une approche personnelle, progressive, hors du cadre professionnel.
-
-          Pourquoi des personnes de confiance finissent par trahir ? Les services de renseignement résument les leviers en quatre lettres, **MICE** : l'argent (*Money*), l'idéologie, la compromission et l'ego.
   - titre: "Les techniques cyber"
     colonnes: 3
     blocs:
