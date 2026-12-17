@@ -5,16 +5,23 @@ permalink: /incident/
 ---
 <section class="view">
   <div class="page-head"><span class="crumb"><a href="{{ '/' | url }}">Accueil</a> / En cas d'incident</span><h1>Que se passe-t-il ?</h1><p>{{ incident.introduction }}</p></div>
+  {% if incident.numeros %}<div class="numeros" aria-label="Numéros utiles">
+    {% for n in incident.numeros %}<a class="numero" href="{{ n.lien }}"><span class="n-nom">{{ n.nom }}</span><strong>{{ n.numero }}</strong><span class="n-detail">{{ n.detail }}</span></a>{% endfor %}
+  </div>{% endif %}
   <div class="chooser" role="group" aria-label="Type d'incident">
     {% for s in incident.situations %}<button class="chip" data-sit="{{ loop.index0 }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ s.titre }}</button>{% endfor %}
   </div>
   {% for s in incident.situations %}
   <div class="situation" data-sit-panel="{{ loop.index0 }}" style="display:grid;gap:16px"{% if not loop.first %} hidden{% endif %}>
-    <h2>{{ s.titre }}</h2>
+    <div><h2>{{ s.titre }}</h2>{% if s.resume %}<p class="meta">{{ s.resume }}</p>{% endif %}</div>
+    <h3>Les bons réflexes, dans l'ordre</h3>
     <div class="steps">{% for e in s.etapes %}<div class="step"><p>{{ e }}</p></div>{% endfor %}</div>
+    {% if s.a_eviter %}<div class="avoid"><h3>À ne pas faire</h3><ul>{% for a in s.a_eviter %}<li>{{ a }}</li>{% endfor %}</ul></div>{% endif %}
+    <h3>Qui contacter</h3>
     <div class="call">{{ s.contact | md | safe }}</div>
   </div>
   {% endfor %}
+  {% if incident.hors_occitanie %}<div class="card"><h3>Votre entreprise n'est pas en Occitanie ?</h3><div class="prose">{{ incident.hors_occitanie | md | safe }}</div></div>{% endif %}
   <p class="meta">Votre référent SECO : {{ site.referent.nom }}, {{ site.referent.telephone }}, {{ site.referent.email }}</p>
 </section>
 <script>

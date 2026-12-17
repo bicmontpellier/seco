@@ -200,14 +200,26 @@ collections:
         file: src/_data/incident.json
         fields:
           - { name: introduction, label: Introduction, widget: text }
+          - name: numeros
+            label: "Numéros utiles (en haut de page)"
+            widget: list
+            summary: "{{fields.nom}}"
+            fields:
+              - { name: nom, label: Nom, widget: string }
+              - { name: numero, label: "Numéro ou adresse affichés", widget: string }
+              - { name: detail, label: "Quand appeler, horaires", widget: string }
+              - { name: lien, label: "Lien (https://, tel: ou mailto:)", widget: string }
           - name: situations
             label: Situations
             widget: list
             summary: "{{fields.titre}}"
             fields:
               - { name: titre, label: Titre, widget: string }
+              - { name: resume, label: "Exemples de situations (une phrase)", widget: string, required: false }
               - { name: etapes, label: "Étapes, dans l'ordre", widget: list, field: { name: etape, label: Étape, widget: string } }
+              - { name: a_eviter, label: "À ne pas faire", widget: list, required: false, field: { name: point, label: Point, widget: string } }
               - { name: contact, label: "Qui contacter", widget: markdown }
+          - { name: hors_occitanie, label: "Encadré « Pas en Occitanie ? »", widget: markdown, required: false }
       - name: navigation
         label: Menu
         file: src/_data/navigation.json

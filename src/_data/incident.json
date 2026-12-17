@@ -1,44 +1,143 @@
 {
-  "introduction": "Choisissez la situation la plus proche. En cas de danger immédiat pour des personnes, appelez le 17.",
+  "introduction": "Choisissez la situation la plus proche : vous aurez les bons réflexes, ce qu'il ne faut surtout pas faire et qui appeler. En cas de danger immédiat pour des personnes, appelez le 17 (ou le 112).",
+  "numeros": [
+    {
+      "nom": "Urgence Cyber'Occ",
+      "numero": "0 800 71 13 13",
+      "detail": "Cyberattaque en Occitanie. Appel gratuit, du lundi au vendredi, 9 h - 12 h 30 et 14 h - 17 h 30.",
+      "lien": "tel:+33800711313"
+    },
+    {
+      "nom": "17Cyber",
+      "numero": "17cyber.gouv.fr",
+      "detail": "Guichet national des victimes de cybermalveillance : diagnostic en ligne et échange par tchat avec un policier ou un gendarme, 24 h/24.",
+      "lien": "https://17cyber.gouv.fr"
+    },
+    {
+      "nom": "Info Escroqueries",
+      "numero": "0 805 805 817",
+      "detail": "Conseil et orientation en cas d'arnaque. Appel gratuit, du lundi au vendredi, 9 h - 18 h 30.",
+      "lien": "tel:+33805805817"
+    },
+    {
+      "nom": "Ingérence, approche suspecte",
+      "numero": "securite-economique@interieur.gouv.fr",
+      "detail": "Adresse de signalement de la DGSI. Mettez en copie la DISSE Occitanie (oc.disse@dreets.gouv.fr) et votre référent SECO.",
+      "lien": "mailto:securite-economique@interieur.gouv.fr?cc=oc.disse@dreets.gouv.fr"
+    }
+  ],
   "situations": [
     {
       "titre": "Cyberattaque ou rançongiciel",
+      "resume": "Écrans bloqués, fichiers chiffrés, demande de rançon, comportement anormal du réseau.",
       "etapes": [
-        "Débranchez les postes touchés du réseau (câble et Wi-Fi), sans les éteindre.",
-        "Ne payez pas la rançon : c'est la recommandation des autorités.",
-        "Prévenez votre prestataire informatique et conservez les preuves.",
-        "Portez plainte dans les 72 heures : c'est obligatoire pour être indemnisé par votre assurance cyber."
+        "Isolez les postes touchés : débranchez le câble réseau et coupez le Wi-Fi. Ne les éteignez pas, la mémoire garde des traces utiles à l'enquête.",
+        "Appelez Urgence Cyber'Occ (0 800 71 13 13) ou faites le diagnostic sur 17cyber.gouv.fr : ils qualifient l'incident et donnent les premiers gestes.",
+        "Prévenez votre prestataire informatique et votre assureur. Utilisez un téléphone ou une messagerie qui ne passe pas par le système touché.",
+        "Conservez les preuves : photo de l'écran de rançon, messages reçus, heure des premiers symptômes, journaux de connexion.",
+        "Portez plainte dans les 72 heures auprès de la police ou de la gendarmerie : c'est obligatoire pour être indemnisé par votre assurance cyber.",
+        "Si des données personnelles (clients, salariés) ont pu être touchées, notifiez la CNIL dans les 72 heures.",
+        "Avant de redémarrer, changez tous les mots de passe depuis un poste sain et ne restaurez que des sauvegardes vérifiées.",
+        "Préparez un message court et factuel pour vos salariés, clients et partenaires : ils peuvent être ciblés à leur tour."
       ],
-      "contact": "**17Cyber**, le guichet officiel d'assistance : [17cyber.gouv.fr](https://17cyber.gouv.fr). Prestataires de réponse à incident labellisés sur [MesServicesCyber](https://messervices.cyber.gouv.fr/prestataires-labellises/)."
+      "a_eviter": [
+        "Payer la rançon : rien ne garantit la récupération des données, et cela finance les attaquants.",
+        "Éteindre ou réinstaller les machines avant l'analyse : les preuves disparaissent.",
+        "Brancher vos sauvegardes sur le réseau infecté.",
+        "Communiquer sur l'attaque depuis une messagerie peut-être compromise."
+      ],
+      "contact": "**En Occitanie** : Urgence Cyber'Occ, **0 800 71 13 13** (gratuit), le centre régional de réponse aux incidents pour les TPE, PME, collectivités et associations. Il aide à porter plainte et oriente vers des prestataires qualifiés de la région.\n\n**Partout, 24 h/24** : [17cyber.gouv.fr](https://17cyber.gouv.fr). Prestataires labellisés sur [MesServicesCyber](https://messervices.cyber.gouv.fr/prestataires-labellises/). Outils de déchiffrement gratuits pour certains rançongiciels : [NoMoreRansom](https://www.nomoreransom.org/fr/index.html).\n\n**Données personnelles** : [notifier une violation à la CNIL](https://www.cnil.fr/fr/notifier-une-violation-de-donnees-personnelles)."
     },
     {
-      "titre": "Virement frauduleux, faux RIB",
+      "titre": "Messagerie ou compte piraté",
+      "resume": "Courriels envoyés à votre insu, mot de passe changé, connexion inconnue, lien d'hameçonnage cliqué.",
       "etapes": [
-        "Appelez immédiatement votre banque pour demander le blocage ou le rappel des fonds.",
-        "Rassemblez les échanges : courriels, factures, numéros appelants.",
-        "Portez plainte au commissariat ou à la gendarmerie.",
-        "Prévenez votre service comptable : une seconde tentative suit souvent."
+        "Changez immédiatement le mot de passe du compte, depuis un appareil sain, puis celui de tous les comptes qui utilisaient le même.",
+        "Activez la double authentification (code par application ou SMS) sur la messagerie et les comptes sensibles.",
+        "Déconnectez toutes les sessions ouvertes et vérifiez les règles de transfert ou de redirection ajoutées dans la messagerie : les escrocs s'en servent pour lire vos échanges.",
+        "Prévenez vos contacts que des messages frauduleux ont pu partir en votre nom, en particulier vos clients : ils pourraient recevoir un faux RIB.",
+        "Si vous avez saisi des coordonnées bancaires, appelez votre banque pour faire opposition.",
+        "Signalez le message d'hameçonnage et, en cas de préjudice, portez plainte."
       ],
-      "contact": "**Votre banque**, puis la police ou la gendarmerie. Les premières heures comptent."
+      "a_eviter": [
+        "Répondre au message frauduleux ou cliquer à nouveau sur ses liens.",
+        "Supprimer les messages suspects : ce sont des preuves.",
+        "Réutiliser un ancien mot de passe ou le même sur plusieurs services."
+      ],
+      "contact": "**Diagnostic et conseils** : [17cyber.gouv.fr](https://17cyber.gouv.fr). En Occitanie, Urgence Cyber'Occ au **0 800 71 13 13**.\n\n**Signaler** : courriel frauduleux sur [Signal Spam](https://www.signal-spam.fr), SMS frauduleux par transfert au **33700**, carte bancaire utilisée sur [Perceval](https://www.service-public.gouv.fr/particuliers/vosdroits/R46526) après opposition auprès de la banque."
     },
     {
-      "titre": "Approche suspecte",
+      "titre": "Arnaque au président, faux RIB, faux fournisseur",
+      "resume": "Un virement urgent et confidentiel demandé par un « dirigeant », un changement de coordonnées bancaires d'un fournisseur, un faux conseiller bancaire.",
       "etapes": [
-        "Ne donnez pas suite tout de suite et ne transmettez aucun document.",
-        "Notez les faits : qui, quand, quelles demandes.",
-        "Parlez-en à votre référent SECO, en toute confidentialité : il remonte l'alerte aux services de l'État."
+        "Le virement est parti : appelez votre banque tout de suite et demandez le rappel des fonds. Les chances de récupération diminuent fortement après 48 heures.",
+        "Le virement n'est pas encore parti : arrêtez tout et vérifiez la demande en rappelant la personne sur un numéro que vous connaissez déjà, jamais celui donné dans le message.",
+        "Rassemblez les preuves : courriels avec leurs adresses complètes, factures, RIB reçus, numéros appelants, heures des appels.",
+        "Portez plainte au commissariat ou à la gendarmerie avec ces éléments et l'attestation de votre banque.",
+        "Vérifiez que votre messagerie n'est pas piratée : les escrocs connaissent souvent vos échanges réels avec vos fournisseurs.",
+        "Alertez la comptabilité, la direction et vos fournisseurs habituels : une deuxième tentative suit souvent la première."
       ],
-      "contact": "**Votre référent SECO** : voir la page Contact."
+      "a_eviter": [
+        "Céder à l'urgence ou à la confidentialité exigée : ce sont les deux signes classiques de l'arnaque.",
+        "Valider un changement de RIB sur la seule foi d'un courriel ou d'un courrier.",
+        "Donner un code de validation reçu par SMS à un « conseiller » au téléphone : votre banque ne le demande jamais."
+      ],
+      "contact": "**D'abord votre banque**, puis la police ou la gendarmerie pour la plainte.\n\n**Conseil et orientation** : Info Escroqueries, **0 805 805 817** (gratuit, du lundi au vendredi, 9 h - 18 h 30).\n\n**Prévenez aussi votre référent SECO** : ces tentatives ciblent souvent plusieurs entreprises d'un même territoire, il diffuse l'alerte."
     },
     {
-      "titre": "Fuite d'informations",
+      "titre": "Approche suspecte, ingérence",
+      "resume": "Sollicitation insistante d'un « investisseur », d'un cabinet ou d'un chercheur, visite ou stagiaire trop curieux, offre de rachat inattendue, questions intrusives en salon.",
       "etapes": [
-        "Identifiez ce qui est sorti, quand et par quel canal.",
-        "Coupez les accès concernés.",
-        "Si des données personnelles sont touchées, vérifiez votre obligation de notification à la CNIL.",
-        "Contactez votre référent SECO pour être orienté."
+        "Ne donnez pas suite dans l'immédiat et ne transmettez aucun document, plan ou donnée, même « pour une simple étude ».",
+        "Notez les faits dès que possible : qui, quand, où, par quel canal, quelles questions, quelles personnes présentes. Gardez cartes de visite, courriels et numéros.",
+        "Vérifiez discrètement l'identité de l'interlocuteur et de sa structure, sans lui signaler vos doutes.",
+        "Limitez les accès : visiteurs accompagnés, zones et fichiers sensibles fermés, pas de photos dans les ateliers.",
+        "Signalez l'approche à la DGSI par courriel, en mettant en copie la DISSE de votre région et votre référent SECO. Le signalement est confidentiel.",
+        "Pour une offre de rachat ou une entrée au capital par un investisseur étranger, contactez la DISSE avant tout engagement : une autorisation préalable peut être nécessaire."
       ],
-      "contact": "**Votre référent SECO** : voir la page Contact."
+      "a_eviter": [
+        "Confronter la personne ou lui montrer vos soupçons.",
+        "En parler largement en interne avant d'avoir signalé les faits.",
+        "Signer un accord de confidentialité ou une lettre d'intention sans avoir fait vérifier l'interlocuteur."
+      ],
+      "contact": "**Signalement** : DGSI, [securite-economique@interieur.gouv.fr](mailto:securite-economique@interieur.gouv.fr?cc=oc.disse@dreets.gouv.fr), avec **en copie la DISSE Occitanie** : [oc.disse@dreets.gouv.fr](mailto:oc.disse@dreets.gouv.fr) (sites de Montpellier et de Toulouse, DREETS Occitanie).\n\n**Votre référent SECO** peut faire le signalement avec vous : voir la page Contact."
+    },
+    {
+      "titre": "Vol de matériel ou de documents",
+      "resume": "Ordinateur, téléphone, clé USB, prototype ou dossier volé : au bureau, en déplacement, dans un véhicule, à l'étranger.",
+      "etapes": [
+        "Faites bloquer les accès de l'appareil volé : comptes, messagerie, VPN, mots de passe enregistrés. Lancez l'effacement à distance s'il est prévu.",
+        "Faites suspendre la ligne et la carte SIM auprès de l'opérateur.",
+        "Listez précisément ce que contenait l'appareil ou le dossier : données clients, plans, offres, données personnelles.",
+        "Portez plainte au commissariat ou à la gendarmerie (ou auprès des autorités locales et du consulat en cas de vol à l'étranger). Le récépissé est demandé par l'assurance.",
+        "Si des données personnelles sont concernées et que l'appareil n'était pas chiffré, notifiez la CNIL dans les 72 heures.",
+        "Si le vol paraît ciblé (seul l'ordinateur d'un ingénieur emporté, documents techniques visés, vol pendant un déplacement professionnel), signalez-le aussi comme une possible ingérence."
+      ],
+      "a_eviter": [
+        "Attendre de « voir si l'appareil réapparaît » avant de couper les accès.",
+        "Se reconnecter avec les mêmes mots de passe sur un nouvel appareil.",
+        "Récupérer et réutiliser un appareil rendu ou retrouvé sans le faire contrôler."
+      ],
+      "contact": "**Plainte** : commissariat ou gendarmerie. Pour un vol sans auteur connu, la [plainte en ligne](https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/plainte-en-ligne) permet de gagner du temps.\n\n**Vol ciblé ou suspect** : DGSI, [securite-economique@interieur.gouv.fr](mailto:securite-economique@interieur.gouv.fr?cc=oc.disse@dreets.gouv.fr), en copie la DISSE Occitanie ([oc.disse@dreets.gouv.fr](mailto:oc.disse@dreets.gouv.fr)) et votre référent SECO."
+    },
+    {
+      "titre": "Fuite ou vol de données",
+      "resume": "Fichiers clients, plans ou offres qui circulent, salarié qui part avec des données, données publiées en ligne.",
+      "etapes": [
+        "Identifiez ce qui est sorti, quand, par quel canal (courriel, clé USB, partage en ligne, ancien salarié) et qui y avait accès.",
+        "Coupez les accès concernés : comptes d'un salarié sur le départ, liens de partage, accès d'un prestataire.",
+        "Conservez les preuves sans les modifier : journaux de connexion, courriels, historiques de téléchargement. Faites-vous aider d'un professionnel pour ne pas les altérer.",
+        "Si des données personnelles sont touchées, notifiez la CNIL dans les 72 heures et, si le risque est élevé, informez les personnes concernées.",
+        "Consultez un avocat : la loi protège le secret des affaires si vous aviez pris des mesures pour protéger ces informations.",
+        "Portez plainte, et signalez les faits si la fuite profite à un concurrent ou à une entité étrangère."
+      ],
+      "a_eviter": [
+        "Accuser publiquement une personne avant d'avoir établi les faits.",
+        "Fouiller vous-même le poste ou la messagerie personnelle d'un salarié : faites appel à un professionnel et respectez le droit du travail.",
+        "Laisser actifs les comptes d'une personne qui a quitté l'entreprise."
+      ],
+      "contact": "**Données personnelles** : [notifier une violation à la CNIL](https://www.cnil.fr/fr/notifier-une-violation-de-donnees-personnelles).\n\n**Fuite au profit d'un concurrent ou d'une entité étrangère** : DGSI, [securite-economique@interieur.gouv.fr](mailto:securite-economique@interieur.gouv.fr?cc=oc.disse@dreets.gouv.fr), en copie la DISSE Occitanie ([oc.disse@dreets.gouv.fr](mailto:oc.disse@dreets.gouv.fr)).\n\n**Votre référent SECO** vous oriente : voir la page Contact."
     }
-  ]
+  ],
+  "hors_occitanie": "Les numéros nationaux (17Cyber, Info Escroqueries, CNIL, DGSI) valent partout en France. Pour le reste, contactez les relais de votre région : le CSIRT régional (proposé par [17cyber.gouv.fr](https://17cyber.gouv.fr) après le diagnostic) et la DISSE de votre région, listée dans l'[annuaire des DISSE](https://www.entreprises.gouv.fr/espace-entreprises/etre-accompagne/annuaire-des-disse-en-region), à mettre en copie de vos signalements."
 }
