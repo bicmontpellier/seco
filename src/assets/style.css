@@ -209,3 +209,13 @@ details.ev{overflow-wrap:anywhere}
 .quiz .opt.ko::before{content:"✗ "}
 .quiz .expl{color:var(--ink)}
 .quiz .score{border-color:var(--teal)}
+
+/* Page incident : numéros utiles et « à ne pas faire » */
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.numero{display:grid;gap:4px;align-content:start;padding:16px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--coral);text-decoration:none;color:var(--ink);min-width:0;overflow-wrap:anywhere}
+.numero:hover{border-color:var(--coral)}
+.numero .n-nom{font-size:.85rem;font-weight:600;color:var(--muted)}
+.numero strong{font-family:var(--display);font-size:1.2rem;font-variant-numeric:tabular-nums}
+.numero .n-detail{font-size:.85rem;color:var(--muted)}
+.avoid{padding:16px 18px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--teal);display:grid;gap:8px}
+.avoid ul{padding-left:20px;display:grid;gap:4px;color:var(--muted)}
