@@ -5,22 +5,28 @@ permalink: /incident/
 ---
 <section class="view">
   <div class="page-head"><span class="crumb"><a href="{{ '/' | url }}">Accueil</a> / En cas d'incident</span><h1>Que se passe-t-il ?</h1><p>{{ incident.introduction }}</p></div>
-  {% if incident.numeros %}<div class="numeros" aria-label="Numéros utiles">
+  <div class="incident-layout">
+    <div class="sit-list" role="group" aria-labelledby="sit-label">
+      <p id="sit-label" class="sit-label">1. Choisissez votre situation</p>
+      {% for s in incident.situations %}<button class="sit-btn" data-sit="{{ loop.index0 }}" aria-controls="sit-{{ loop.index0 }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ s.titre }}</button>{% endfor %}
+    </div>
+    <div class="sit-panels">
+      <p class="sit-label">2. Suivez les bons réflexes</p>
+      {% for s in incident.situations %}
+      <div class="situation" id="sit-{{ loop.index0 }}" data-sit-panel="{{ loop.index0 }}" tabindex="-1"{% if not loop.first %} hidden{% endif %}>
+        <div><h2>{{ s.titre }}</h2>{% if s.resume %}<p class="meta">{{ s.resume }}</p>{% endif %}</div>
+        <h3>Les bons réflexes, dans l'ordre</h3>
+        <div class="steps">{% for e in s.etapes %}<div class="step"><p>{{ e }}</p></div>{% endfor %}</div>
+        {% if s.a_eviter %}<div class="avoid"><h3>À ne pas faire</h3><ul>{% for a in s.a_eviter %}<li>{{ a }}</li>{% endfor %}</ul></div>{% endif %}
+        <h3>Qui contacter</h3>
+        <div class="call">{{ s.contact | md | safe }}</div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% if incident.numeros %}<div class="numeros-bloc"><h2>Numéros utiles, toutes situations</h2><div class="numeros">
     {% for n in incident.numeros %}<a class="numero" href="{{ n.lien }}"><span class="n-nom">{{ n.nom }}</span><strong>{{ n.numero }}</strong><span class="n-detail">{{ n.detail }}</span></a>{% endfor %}
-  </div>{% endif %}
-  <div class="chooser" role="group" aria-label="Type d'incident">
-    {% for s in incident.situations %}<button class="chip" data-sit="{{ loop.index0 }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ s.titre }}</button>{% endfor %}
-  </div>
-  {% for s in incident.situations %}
-  <div class="situation" data-sit-panel="{{ loop.index0 }}" style="display:grid;gap:16px"{% if not loop.first %} hidden{% endif %}>
-    <div><h2>{{ s.titre }}</h2>{% if s.resume %}<p class="meta">{{ s.resume }}</p>{% endif %}</div>
-    <h3>Les bons réflexes, dans l'ordre</h3>
-    <div class="steps">{% for e in s.etapes %}<div class="step"><p>{{ e }}</p></div>{% endfor %}</div>
-    {% if s.a_eviter %}<div class="avoid"><h3>À ne pas faire</h3><ul>{% for a in s.a_eviter %}<li>{{ a }}</li>{% endfor %}</ul></div>{% endif %}
-    <h3>Qui contacter</h3>
-    <div class="call">{{ s.contact | md | safe }}</div>
-  </div>
-  {% endfor %}
+  </div></div>{% endif %}
   {% if incident.hors_occitanie %}<div class="card"><h3>Votre entreprise n'est pas en Occitanie ?</h3><div class="prose">{{ incident.hors_occitanie | md | safe }}</div></div>{% endif %}
   <p class="meta">Votre référent SECO : {{ site.referent.nom }}, {{ site.referent.telephone }}, {{ site.referent.email }}</p>
 </section>
@@ -28,6 +34,7 @@ permalink: /incident/
 (function(){
   var chips=[].slice.call(document.querySelectorAll('[data-sit]')),panels=[].slice.call(document.querySelectorAll('[data-sit-panel]'));
   chips.forEach(function(c){c.addEventListener('click',function(){chips.forEach(function(x){x.setAttribute('aria-pressed',x===c)});
-    panels.forEach(function(p){p.hidden=p.dataset.sitPanel!==c.dataset.sit})})});
+    panels.forEach(function(p){p.hidden=p.dataset.sitPanel!==c.dataset.sit});
+    if(window.matchMedia('(max-width:860px)').matches){var p=document.getElementById('sit-'+c.dataset.sit);p.scrollIntoView({behavior:'smooth',block:'start'});p.focus({preventScroll:true})}})});
 })();
 </script>
